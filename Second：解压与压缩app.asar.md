@@ -68,6 +68,6 @@ D:\files
 而新的 app.asar 就是你刚才压缩好的文件
 
 # FAQ
-**安装使用apt-get安装时出错怎么办？**
+**使用`apt-get`命令安装时出错怎么办？**
 * 尝试先更新apt-get然后再试
 * 命令 `apt-get update && apt-get upgrade`
